@@ -1,8 +1,8 @@
-Online Status Check <-> Shows Online Status of Servers when displaying as a List
+1. Online Status Check <-> Shows Online Status of Servers when displaying as a List
 
-More Permissions <-> Adding More Permissions for Various Tasks Related to Remote Commands
+2. More Permissions <-> Adding More Permissions for Various Tasks Related to Remote Commands
 
-Enable/Disable Functionality <-> Allows you to Enable or Disable Certain Functions of the Plugin 
+3. Enable/Disable Functionality <-> Allows you to Enable or Disable Certain Functions of the Plugin 
 Ex: 
 * Send Toggle [Commands] <-> Enables or Disables Ability to Send Commands to External Server 
 * Listen Toggle [Commands] <-> Enables or Disables Ability to Receive Commands from External Server
@@ -11,5 +11,5 @@ Ex:
 * Player Toggle <-> Enables or Disables Ability for Players to Interact with the Plugin
 * And More...
 
-Code Optimization and Cleanup
+4. More In-depth Debug and Error System
 
