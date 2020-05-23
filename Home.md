@@ -1,0 +1,2 @@
+Welcome to the RemoteCommands wiki!
+Remote Commands is a Powerful Plugin Allowing Players or Plugins to Remotely Run Commands or Send Broadcasts to External Minecraft Servers. These Servers do NOT need to be connected Interact in any way. Bungeecord is NOT needed. It allows one server to connect directly to another on any machine with the port open and internet connection.
