@@ -13,3 +13,5 @@ Ex:
 
 4. More In-depth Debug and Error System
 
+5. Re-Implement Debug Toggle Command
+
