@@ -4,3 +4,6 @@
 
 # Version 3.0
 * [Bug #01 Solution] Debug Command Temporarily Removed 
+
+#Version 4.0
+*[Bug #01 Update] Debug Command Restored.
